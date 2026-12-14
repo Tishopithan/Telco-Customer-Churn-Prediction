@@ -1,0 +1,211 @@
+{
+  "rows": 7043,
+  "cols": 21,
+  "blank_totalcharges": 11,
+  "duplicate_rows": 0,
+  "class_counts": {
+    "Stayed": 5174,
+    "Churned": 1869
+  },
+  "churn_rate": 0.2653698707936959,
+  "numeric_describe": {
+    "tenure": {
+      "count": 7043.0,
+      "mean": 32.37,
+      "std": 24.56,
+      "min": 0.0,
+      "25%": 9.0,
+      "50%": 29.0,
+      "75%": 55.0,
+      "max": 72.0
+    },
+    "MonthlyCharges": {
+      "count": 7043.0,
+      "mean": 64.76,
+      "std": 30.09,
+      "min": 18.25,
+      "25%": 35.5,
+      "50%": 70.35,
+      "75%": 89.85,
+      "max": 118.75
+    },
+    "TotalCharges": {
+      "count": 7043.0,
+      "mean": 2279.73,
+      "std": 2266.79,
+      "min": 0.0,
+      "25%": 398.55,
+      "50%": 1394.55,
+      "75%": 3786.6,
+      "max": 8684.8
+    }
+  },
+  "numeric_medians_by_churn": {
+    "tenure": {
+      "Stayed": 38.0,
+      "Churned": 10.0
+    },
+    "MonthlyCharges": {
+      "Stayed": 64.43,
+      "Churned": 79.65
+    },
+    "TotalCharges": {
+      "Stayed": 1679.52,
+      "Churned": 703.55
+    }
+  },
+  "skew": {
+    "tenure": 0.24,
+    "MonthlyCharges": -0.221,
+    "TotalCharges": 0.963
+  },
+  "mannwhitney_p": {
+    "tenure": 2.419635517951866e-208,
+    "MonthlyCharges": 3.311627651988585e-54,
+    "TotalCharges": 5.685033866207314e-83
+  },
+  "churn_by_contract": {
+    "Month-to-month": {
+      "mean": 0.4271,
+      "size": 3875
+    },
+    "One year": {
+      "mean": 0.1127,
+      "size": 1473
+    },
+    "Two year": {
+      "mean": 0.0283,
+      "size": 1695
+    }
+  },
+  "churn_by_tenure_band": {
+    "0-6": {
+      "mean": 0.5294,
+      "size": 1481
+    },
+    "7-12": {
+      "mean": 0.3589,
+      "size": 705
+    },
+    "13-24": {
+      "mean": 0.2871,
+      "size": 1024
+    },
+    "25-36": {
+      "mean": 0.2163,
+      "size": 832
+    },
+    "37-48": {
+      "mean": 0.1903,
+      "size": 762
+    },
+    "49-60": {
+      "mean": 0.1442,
+      "size": 832
+    },
+    "61-72": {
+      "mean": 0.0661,
+      "size": 1407
+    }
+  },
+  "churn_by_monthly_band": {
+    "<35": 0.1089,
+    "35-70": 0.2394,
+    "70-90": 0.378,
+    ">90": 0.3278
+  },
+  "churn_rate_by_category": {
+    "gender": {
+      "Female": 0.2692,
+      "Male": 0.2616
+    },
+    "SeniorCitizen": {
+      "Yes": 0.4168,
+      "No": 0.2361
+    },
+    "Partner": {
+      "No": 0.3296,
+      "Yes": 0.1966
+    },
+    "Dependents": {
+      "No": 0.3128,
+      "Yes": 0.1545
+    },
+    "PhoneService": {
+      "Yes": 0.2671,
+      "No": 0.2493
+    },
+    "MultipleLines": {
+      "Yes": 0.2861,
+      "No": 0.2502
+    },
+    "InternetService": {
+      "Fiber optic": 0.4189,
+      "DSL": 0.1896,
+      "No": 0.074
+    },
+    "OnlineSecurity": {
+      "No": 0.3133,
+      "Yes": 0.1461
+    },
+    "OnlineBackup": {
+      "No": 0.2917,
+      "Yes": 0.2153
+    },
+    "DeviceProtection": {
+      "No": 0.2865,
+      "Yes": 0.225
+    },
+    "TechSupport": {
+      "No": 0.3119,
+      "Yes": 0.1517
+    },
+    "StreamingTV": {
+      "Yes": 0.3007,
+      "No": 0.2433
+    },
+    "StreamingMovies": {
+      "Yes": 0.2994,
+      "No": 0.2438
+    },
+    "Contract": {
+      "Month-to-month": 0.4271,
+      "One year": 0.1127,
+      "Two year": 0.0283
+    },
+    "PaperlessBilling": {
+      "Yes": 0.3357,
+      "No": 0.1633
+    },
+    "PaymentMethod": {
+      "Electronic check": 0.4529,
+      "Mailed check": 0.1911,
+      "Bank transfer (automatic)": 0.1671,
+      "Credit card (automatic)": 0.1524
+    }
+  },
+  "association_with_churn": {
+    "Contract": 0.41,
+    "tenure": 0.352,
+    "InternetService": 0.322,
+    "PaymentMethod": 0.303,
+    "TotalCharges": 0.198,
+    "MonthlyCharges": 0.193,
+    "PaperlessBilling": 0.192,
+    "OnlineSecurity": 0.171,
+    "TechSupport": 0.165,
+    "Dependents": 0.164,
+    "SeniorCitizen": 0.151,
+    "Partner": 0.15,
+    "OnlineBackup": 0.082,
+    "DeviceProtection": 0.066,
+    "StreamingTV": 0.063,
+    "StreamingMovies": 0.061,
+    "MultipleLines": 0.04,
+    "PhoneService": 0.012,
+    "gender": 0.009
+  },
+  "corr_tenure_totalcharges": 0.826,
+  "corr_monthly_totalcharges": 0.651,
+  "corr_fiber_monthly": 0.787
+}

@@ -1,0 +1,190 @@
+train (5634, 18), test (1409, 18), train churn 0.265, test churn 0.265
+S1 default / no SMOTE    KNN           F1=0.553 Rec=0.543 AUC=0.783  (1s)
+S1 default / no SMOTE    LogReg        F1=0.597 Rec=0.551 AUC=0.842  (2s)
+S1 default / no SMOTE    RandomForest  F1=0.571 Rec=0.527 AUC=0.824  (4s)
+S2 default / SMOTE       KNN           F1=0.556 Rec=0.709 AUC=0.768  (4s)
+S2 default / SMOTE       LogReg        F1=0.616 Rec=0.797 AUC=0.840  (5s)
+S2 default / SMOTE       RandomForest  F1=0.585 Rec=0.596 AUC=0.823  (7s)
+S3 tuned / no SMOTE      KNN           F1=0.588 Rec=0.580 AUC=0.837  (16s)
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+/usr/local/lib/python3.13/site-packages/sklearn/metrics/_classification.py:1879: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 due to no predicted samples. Use `zero_division` parameter to control this behavior.
+  _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+S3 tuned / no SMOTE      LogReg        F1=0.593 Rec=0.551 AUC=0.841  (28s)
+S3 tuned / no SMOTE      RandomForest  F1=0.589 Rec=0.543 AUC=0.839  (151s)
+S4 tuned / SMOTE         KNN           F1=0.610 Rec=0.791 AUC=0.827  (165s)
+S4 tuned / SMOTE         LogReg        F1=0.616 Rec=0.775 AUC=0.837  (179s)
+S4 tuned / SMOTE         RandomForest  F1=0.630 Rec=0.781 AUC=0.844  (347s)
+
+Best S4 model by F1: RandomForest
+              setting        model  cv_f1  cv_f1_sd  accuracy  precision  recall    f1  roc_auc  pr_auc
+S1 default / no SMOTE          KNN  0.544     0.027     0.767      0.564   0.543 0.553    0.783   0.516
+S1 default / no SMOTE       LogReg  0.594     0.031     0.803      0.652   0.551 0.597    0.842   0.635
+S1 default / no SMOTE RandomForest  0.552     0.027     0.790      0.623   0.527 0.571    0.824   0.623
+   S2 default / SMOTE          KNN  0.559     0.015     0.699      0.457   0.709 0.556    0.768   0.474
+   S2 default / SMOTE       LogReg  0.630     0.024     0.737      0.503   0.797 0.616    0.840   0.628
+   S2 default / SMOTE RandomForest  0.590     0.022     0.775      0.573   0.596 0.585    0.823   0.600
+  S3 tuned / no SMOTE          KNN  0.606     0.028     0.784      0.596   0.580 0.588    0.837   0.626
+  S3 tuned / no SMOTE       LogReg  0.598     0.028     0.799      0.642   0.551 0.593    0.841   0.627
+  S3 tuned / no SMOTE RandomForest  0.580     0.027     0.799      0.644   0.543 0.589    0.839   0.649
+     S4 tuned / SMOTE          KNN  0.620     0.016     0.732      0.497   0.791 0.610    0.827   0.599
+     S4 tuned / SMOTE       LogReg  0.635     0.017     0.743      0.511   0.775 0.616    0.837   0.627
+     S4 tuned / SMOTE RandomForest  0.639     0.015     0.757      0.528   0.781 0.630    0.844   0.644
+{
+ "KNN | S3 tuned / no SMOTE": {
+  "n_neighbors": 61,
+  "p": 1,
+  "weights": "uniform"
+ },
+ "LogReg | S3 tuned / no SMOTE": {
+  "C": 100,
+  "l1_ratio": 1.0
+ },
+ "RandomForest | S3 tuned / no SMOTE": {
+  "max_depth": 10,
+  "max_features": 0.3,
+  "min_samples_leaf": 1,
+  "n_estimators": 200
+ },
+ "KNN | S4 tuned / SMOTE": {
+  "n_neighbors": 31,
+  "p": 1,
+  "weights": "uniform"
+ },
+ "LogReg | S4 tuned / SMOTE": {
+  "C": 0.01,
+  "l1_ratio": 0.0
+ },
+ "RandomForest | S4 tuned / SMOTE": {
+  "max_depth": 6,
+  "max_features": 0.3,
+  "min_samples_leaf": 5,
+  "n_estimators": 400
+ }
+}
+{
+ "KNN": {
+  "f1_95ci": [
+   0.573,
+   0.645
+  ],
+  "roc_auc_95ci": [
+   0.804,
+   0.849
+  ]
+ },
+ "LogReg": {
+  "f1_95ci": [
+   0.577,
+   0.652
+  ],
+  "roc_auc_95ci": [
+   0.814,
+   0.858
+  ]
+ },
+ "RandomForest": {
+  "f1_95ci": [
+   0.591,
+   0.665
+  ],
+  "roc_auc_95ci": [
+   0.822,
+   0.865
+  ]
+ }
+}
+                  LogReg  RandomForest
+Contract          0.0315        0.1465
+Dependents        0.0011        0.0005
+DeviceProtection  0.0007       -0.0002
+InternetService   0.0110        0.0389
+MonthlyCharges    0.0135        0.0036
+MultipleLines    -0.0001        0.0002
+OnlineBackup      0.0015        0.0012
+OnlineSecurity    0.0044        0.0049
+PaperlessBilling  0.0032        0.0038
+Partner           0.0002       -0.0000
+PaymentMethod     0.0045        0.0031
+PhoneService      0.0033        0.0004
+SeniorCitizen     0.0012        0.0011
+StreamingMovies   0.0002        0.0025
+StreamingTV      -0.0001        0.0015
+TechSupport       0.0041        0.0026
+TotalCharges     -0.0001        0.0070
+tenure            0.0803        0.0263
+num__tenure                                    -0.682
+cat__Contract_Two year                         -0.478
+cat__OnlineSecurity_Yes                        -0.404
+cat__InternetService_No                        -0.368
+cat__TechSupport_Yes                           -0.362
+cat__PhoneService_Yes                          -0.298
+cat__Dependents_Yes                            -0.255
+cat__OnlineBackup_Yes                          -0.173
+cat__PaymentMethod_Credit card (automatic)     -0.129
+cat__PaymentMethod_Bank transfer (automatic)   -0.117
+cat__Contract_One year                         -0.111
+cat__DeviceProtection_Yes                      -0.109
+cat__PaymentMethod_Mailed check                -0.060
+cat__Partner_Yes                               -0.055
+cat__InternetService_DSL                       -0.030
+num__TotalCharges                               0.005
+cat__SeniorCitizen_Yes                          0.111
+cat__StreamingTV_Yes                            0.130
+cat__MultipleLines_Yes                          0.156
+cat__StreamingMovies_Yes                        0.194
+cat__PaymentMethod_Electronic check             0.306
+num__MonthlyCharges                             0.370
+cat__PaperlessBilling_Yes                       0.384
+cat__InternetService_Fiber optic                0.398
+cat__Contract_Month-to-month                    0.589
+       model     attribute  group    n  actual_churn_rate  flagged_rate  recall_TPR   FPR  precision
+         KNN        gender Female  687              0.281         0.425       0.782 0.285      0.517
+         KNN        gender   Male  722              0.251         0.421       0.801 0.294      0.477
+         KNN SeniorCitizen     No 1187              0.233         0.377       0.754 0.262      0.465
+         KNN SeniorCitizen    Yes  222              0.441         0.671       0.898 0.492      0.591
+      LogReg        gender Female  687              0.281         0.409       0.772 0.267      0.530
+      LogReg        gender   Male  722              0.251         0.398       0.779 0.270      0.491
+      LogReg SeniorCitizen     No 1187              0.233         0.352       0.728 0.238      0.481
+      LogReg SeniorCitizen    Yes  222              0.441         0.676       0.908 0.492      0.593
+RandomForest        gender Female  687              0.281         0.387       0.751 0.245      0.545
+RandomForest        gender   Male  722              0.251         0.398       0.812 0.259      0.512
+RandomForest SeniorCitizen     No 1187              0.233         0.347       0.746 0.226      0.500
+RandomForest SeniorCitizen    Yes  222              0.441         0.635       0.878 0.444      0.610
+{
+ "KNN": {
+  "f1_with_gender": 0.6088709677419355,
+  "auc_with_gender": 0.8282996202433542,
+  "f1_without_gender": 0.6103092783505155,
+  "auc_without_gender": 0.8273489369397298
+ },
+ "LogReg": {
+  "f1_with_gender": 0.6158730158730159,
+  "auc_with_gender": 0.8370275646490482,
+  "f1_without_gender": 0.6157112526539278,
+  "auc_without_gender": 0.8372084011470201
+ },
+ "RandomForest": {
+  "f1_with_gender": 0.6335135135135135,
+  "auc_with_gender": 0.843741765480896,
+  "f1_without_gender": 0.6299892125134844,
+  "auc_without_gender": 0.8436720142602496
+ }
+}
+done in 374s
