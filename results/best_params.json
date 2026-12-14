@@ -1,0 +1,32 @@
+{
+  "KNN | S3 tuned / no SMOTE": {
+    "n_neighbors": 61,
+    "p": 1,
+    "weights": "uniform"
+  },
+  "LogReg | S3 tuned / no SMOTE": {
+    "C": 100,
+    "l1_ratio": 1.0
+  },
+  "RandomForest | S3 tuned / no SMOTE": {
+    "max_depth": 10,
+    "max_features": 0.3,
+    "min_samples_leaf": 1,
+    "n_estimators": 200
+  },
+  "KNN | S4 tuned / SMOTE": {
+    "n_neighbors": 31,
+    "p": 1,
+    "weights": "uniform"
+  },
+  "LogReg | S4 tuned / SMOTE": {
+    "C": 0.01,
+    "l1_ratio": 0.0
+  },
+  "RandomForest | S4 tuned / SMOTE": {
+    "max_depth": 6,
+    "max_features": 0.3,
+    "min_samples_leaf": 5,
+    "n_estimators": 400
+  }
+}
